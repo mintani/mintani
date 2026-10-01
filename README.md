@@ -1,7 +1,7 @@
 # 👋🏻Hello!
 
 I’m mintani.I’m currently studying computer/data science on NIT(Nippon Institute of University)<br>
-I’m working at Alaia.
+I’m working at Alaia.(and more)
 
 ## 💻My Skills
 
