@@ -7,29 +7,29 @@ I’m working at Alaia.(and more)
 
 ### ≥Programming Languages
 
-![My Skills](https://go-skill-icons.vercel.app/api/icons?i=typescript,javascript,python&theme=light)
+![My Skills](https://skillicons.dev/icons?i=ts,js,py&theme=light)
 
 ### 🏗️Frameworks
 
-![My Skills](https://go-skill-icons.vercel.app/api/icons?i=nextjs,react,prisma,tailwindcss,shadcn&theme=light)
+![My Skills](https://skillicons.dev/icons?i=nextjs,react,prisma,tailwind&theme=light) <img src="https://cdn.simpleicons.org/shadcnui" height="48" alt="shadcn/ui">
 
-![My Skills](https://go-skill-icons.vercel.app/api/icons?i=hono,fastapi,better-auth&theme=light)
+<img src="https://cdn.simpleicons.org/hono" height="48" alt="Hono"> ![My Skills](https://skillicons.dev/icons?i=fastapi&theme=light) <img src="https://cdn.simpleicons.org/betterauth" height="48" alt="Better Auth">
 
 ### 🔧Tools/Platforms
 
-![My Skills](https://go-skill-icons.vercel.app/api/icons?i=figma,docker,aws,pnpm,bun,vercel,github&theme=light)
+![My Skills](https://skillicons.dev/icons?i=figma,docker,aws,pnpm,bun,vercel,github&theme=light)
 
 ### ⌨️IDEs
 
-![My Skills](https://go-skill-icons.vercel.app/api/icons?i=vscode,cursor&theme=light)
+![My Skills](https://skillicons.dev/icons?i=vscode&theme=light) <img src="https://cdn.simpleicons.org/cursor" height="48" alt="Cursor">
 
 ## 📊 GitHub Stats:
 
-![](https://github-readme-stats.shion.dev/api?username=mintani&theme=vue&hide_border=false&include_all_commits=true&count_private=true)<br/>
+![](https://github-readme-stats.vercel.app/api?username=mintani&theme=vue&hide_border=false&include_all_commits=true&count_private=true)<br/>
 
 ![](https://streak-stats.demolab.com/?user=mintani&theme=vue&hide_border=false)<br/>
 
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=mintani&theme=vue&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=mintani&theme=vue&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
 ## 🌐Socials
 
